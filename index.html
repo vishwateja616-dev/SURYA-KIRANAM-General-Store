@@ -146,13 +146,37 @@ html = r'''<!DOCTYPE html>
     <div class="modal-card">
       <button class="close" onclick="closeLogin()" aria-label="Close">×</button>
       <h3 id="loginTitle">Customer Login</h3>
-      <p>మీ మొబైల్ నంబర్ నమోదు చేయండి.</p>
-      <form onsubmit="event.preventDefault();alert('Login వ్యవస్థను తర్వాత OTP సేవతో అనుసంధానించాలి.');">
-        <label for="phone">మొబైల్ నంబర్</label>
-        <input id="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 అంకెల మొబైల్ నంబర్" required>
-        <button class="btn btn-primary" type="submit">CONTINUE →</button>
-      </form>
-      <p class="note">గమనిక: ఇది ఫ్రంట్‌పేజ్ డెమో. నిజమైన OTP, Google login, customer accounts కోసం సురక్షితమైన backend కనెక్షన్ ఇంకా ఏర్పాటు చేయాలి.</p>
+
+<p>Welcome to Surya Kiranam General Store</p>
+
+<div style="display:flex;flex-direction:column;gap:12px;margin-top:20px;">
+
+  <button class="btn btn-primary" type="button"
+    onclick="alert('Google Login setup required')">
+    Continue with Google
+  </button>
+
+  <form onsubmit="event.preventDefault();alert('OTP service setup required');">
+    <label for="phone">Mobile Number</label>
+    <input id="phone" type="tel"
+      inputmode="numeric"
+      pattern="[0-9]{10}"
+      maxlength="10"
+      placeholder="Enter 10 digit mobile number"
+      required>
+    <button class="btn btn-primary" type="submit">
+      Continue with Mobile
+    </button>
+  </form>
+
+  <button class="btn btn-primary" type="button"
+    onclick="alert('Account registration setup required')">
+    Create Account
+  </button>
+
+</div>
+
+<p class="note">Secure Customer Login - Surya Kiranam General Store</p>
     </div>
   </div>
   <script>
